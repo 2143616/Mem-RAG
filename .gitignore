@@ -1,0 +1,19 @@
+# 模型文件（太大）
+hf_models/
+
+# 数据库文件
+database/
+
+# Python
+__pycache__/
+*.pyc
+
+# IDE
+.idea/
+
+# 生成的文档
+README_hyl.html
+README_hyl.md
+
+# Mac
+.DS_Store

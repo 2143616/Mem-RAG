@@ -1,0 +1,8 @@
+2026-06-12 15:20:07,978 - rag_system - INFO - [Retriever] 初始化检索服务...
+2026-06-12 15:20:07,978 - rag_system - ERROR - [Error] 连接 Milvus 失败: <ConnectionConfigException: (code=1, message=Open local milvus failed, dir: database not exists)>
+2026-06-12 15:20:07,979 - rag_system - INFO - [Milvus] 尝试创建新的数据库...
+2026-06-12 15:20:08,124 - rag_system - INFO - [Milvus] 成功创建并连接到新数据库
+2026-06-12 15:20:08,134 - rag_system - DEBUG - [History] 会话 user002 的历史消息: []
+2026-06-12 15:20:08,145 - rag_system - INFO - [Milvus] 集合 rag_collection 不存在，返回空结果
+2026-06-12 15:20:16,776 - rag_system - INFO - ------------------------------
+2026-06-12 15:20:16,777 - rag_system - INFO - AI 回复: 周杰伦出生于1979年1月18日。虽然这个问题和动画片分析没有直接关系，但周杰伦作为一位非常有影响力的歌手，在多部电影中也有精彩的表现，并且他的音乐作品也经常被用作动画或电影的主题曲，所以了解这一点对于一些粉丝来说也是挺有意思的。如果你对某个特定的动画片或者周杰伦参与过的动画相关项目感兴趣的话，欢迎告诉我更多细节！
